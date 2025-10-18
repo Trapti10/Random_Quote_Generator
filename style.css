@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Playwrite+AU+SA:wght@100..400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Martel Sans", sans-serif;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: url(bg.jpg) no-repeat center /cover;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 150px;
+  color: white;
+  align-items: center;
+  min-height: 120vh;
+}
+
+.quote-box {
+  background: transparent;
+  padding: 15px 50px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(250, 248, 248, 0.1);
+  margin: auto;
+  max-width: 500px;
+  position: relative;
+}
+
+h1::after {
+  content: '';
+  height: 4px;
+  width: 90px;
+  background: rgb(23, 124, 229);
+  position: absolute;
+  border-radius: 3px;
+  top: 60px;
+  left: 238px;
+  display: block;
+  background: rgb(23, 124, 229);
+  margin: 3px auto 0 auto;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #3176e4;
+  height: 45px;
+  color: white;
+  border: none;
+  border-radius: 55px;
+  cursor: pointer;
+
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 1.5rem;
+  }
+
+  .quote-box {
+    padding: 1.5rem;
+    width: 95%;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    padding: 1.9rem;
+    background-attachment: scroll;
+  }
+
+  .quote-box {
+    padding: 1rem;
+    margin-top: 100px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  h1::after {
+    display: none;
+  }
+}
